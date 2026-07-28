@@ -7,6 +7,8 @@ from Controller.PatientController import PatientController
 from Controller.AppointmentController import AppointmentController
 import sys
 
+#main
+
 def main():
     print("Welcome to Hospital Management System")
     print("Please select an option from the following list")
