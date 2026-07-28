@@ -1,0 +1,49 @@
+            Requirements
+            ------------
+            1. Python 3.x
+            2. pip
+
+            Installation
+            ------------
+            1. Open Command Prompt
+            2. Type "pip install -r requirements.txt"
+            3. Type "python main.py"
+
+            Usage
+            -----
+            1. Book an appointment
+                1. Enter doctor ID
+                2. Enter patient ID
+                3. Enter your option
+                4. Booking appointment for doctor and patient
+
+            2. View patient
+                1. Enter patient ID
+                2. Enter your option
+                3. Viewing patient
+
+            3. View doctor
+                1. Enter doctor ID
+                2. Enter your option
+                3. Viewing doctor
+
+            4. View appointment
+                1. Enter appointment ID
+                2. Enter your option
+                3. Viewing appointment
+
+            5. View all patients
+                1. Enter your option
+                2. Viewing all patients
+
+            6. View all doctors
+                1. Enter your option
+                2. Viewing all doctors
+
+            7. View all appointments
+                1. Enter your option
+                2. Viewing all appointments
+
+            8. Exit
+                1. Enter your option
+                
