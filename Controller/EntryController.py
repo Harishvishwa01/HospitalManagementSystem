@@ -20,3 +20,7 @@ class EntryController:
 
     def ViewAllAppointments(self):
         print("Viewing all appointments")
+
+
+    def greet(self):
+        print("Welcome to Hospital Management System")
